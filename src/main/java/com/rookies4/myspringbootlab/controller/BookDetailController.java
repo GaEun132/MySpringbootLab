@@ -13,7 +13,7 @@ import java.util.List;
 @RestController
 @RequiredArgsConstructor
 @RequestMapping("/api/books")
-public class BookController {
+public class BookDetailController {
 
     private final BookService bookService;
 
